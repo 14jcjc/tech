@@ -40,6 +40,44 @@ image: cover-book-umigame-vol1.png
 * ひとりでも遊べる構成
 * 解答後の「発想のポイント」で、真相にたどり着くための着眼点を振り返れる
 
+<div class="gallery-image gallery-base">
+  <a href="VOL1_Q06_1600.png" data-width="1600" data-height="2099">
+    <img src="VOL1_Q06_1600.png"
+      alt="水族館でクラゲを指さす女性と、隣に立つ男性" 
+      style="display: block; margin: auto; width: 100%; max-width: 360px; height: auto;">
+  </a>
+</div>
+
+<div class="gallery-image gallery-base">
+  <a href="VOL1_Q44_1600.png" data-width="1600" data-height="1077">
+    <img src="VOL1_Q44_1600.png"
+      alt="探偵事務所のソファで用紙を読む女性" 
+      style="display: block; margin: auto; width: 100%; max-width: 360px; height: auto;">
+  </a>
+</div>
+
+<div style="text-align: center;">
+  <span style="font-size: 0.9em;">
+    本書の挿絵より
+  </span>
+</div>
+
+<!-- <div class="gallery-image gallery-base">
+  <a href="VOL1_Q06_1600.png" data-width="1600" data-height="2099">
+    <img src="VOL1_Q06_1600.png" alt="本書の挿絵1" style="display: block; margin: auto;">
+  </a>
+</div>
+
+<div class="gallery-image gallery-base">
+  <a href="VOL1_Q44_1600.png" data-width="1600" data-height="1077">
+    <img src="VOL1_Q44_1600.png" alt="本書の挿絵2" style="display: block; margin: auto;">
+  </a>
+</div>
+
+<span style="font-size: 0.9em;">
+本書の挿絵より
+</span> -->
+
 ## 収録問題例
 
 ### 問題例1：目覚めのインスピレーション
