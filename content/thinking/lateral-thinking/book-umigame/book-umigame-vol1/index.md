@@ -58,7 +58,7 @@ image: cover-book-umigame-vol1.png
 
 <div style="text-align: center;">
   <span style="font-size: 0.9em;">
-    本書の挿絵より
+    本書のイラストより
   </span>
 </div>
 
