@@ -41,7 +41,7 @@ image: cover-book-umigame-vol1.png
 * 解答後の「発想のポイント」で、真相にたどり着くための着眼点を振り返れる
 
 <div class="gallery-image gallery-base">
-  <a href="K_VOL1_Q06_1600.png" data-width="1600" data-height="2099">
+  <a href="K_VOL1_Q06_1600.png" data-width="1600" data-height="2089">
     <img src="K_VOL1_Q06_1600.png"
       alt="水族館でクラゲを指さす女性と、隣に立つ男性" 
       style="display: block; margin: auto; width: 100%; max-width: 360px; height: auto;">
@@ -49,7 +49,7 @@ image: cover-book-umigame-vol1.png
 </div>
 
 <div class="gallery-image gallery-base" style="margin-top: 16px;">
-  <a href="K_VOL1_Q44_1600.png" data-width="1600" data-height="1077">
+  <a href="K_VOL1_Q44_1600.png" data-width="1600" data-height="1088">
     <img src="K_VOL1_Q44_1600.png"
       alt="探偵事務所のソファで用紙を読む女性" 
       style="display: block; margin: auto; width: 100%; max-width: 360px; height: auto;">
