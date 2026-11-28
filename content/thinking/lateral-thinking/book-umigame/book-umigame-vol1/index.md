@@ -48,7 +48,7 @@ image: cover-book-umigame-vol1.png
   </a>
 </div>
 
-<div class="gallery-image gallery-base">
+<div class="gallery-image gallery-base" style="margin-top: 16px;">
   <a href="VOL1_Q44_1600.png" data-width="1600" data-height="1077">
     <img src="VOL1_Q44_1600.png"
       alt="探偵事務所のソファで用紙を読む女性" 
@@ -62,21 +62,13 @@ image: cover-book-umigame-vol1.png
   </span>
 </div>
 
-<!-- <div class="gallery-image gallery-base">
-  <a href="VOL1_Q06_1600.png" data-width="1600" data-height="2099">
-    <img src="VOL1_Q06_1600.png" alt="本書の挿絵1" style="display: block; margin: auto;">
-  </a>
-</div>
-
-<div class="gallery-image gallery-base">
-  <a href="VOL1_Q44_1600.png" data-width="1600" data-height="1077">
-    <img src="VOL1_Q44_1600.png" alt="本書の挿絵2" style="display: block; margin: auto;">
-  </a>
-</div>
-
-<span style="font-size: 0.9em;">
-本書の挿絵より
-</span> -->
+<!-- * 掲載する挿絵の候補：
+「Q-6 ファントム・アニバーサリー」では、ヒロトとモエカが水族館にいます。モエカは後ろ姿です。
+「Q-12 探偵、密室の逆説」では、探偵がテーブルで顧客に説明をしています。
+「Q-11 美学のセレモニー」の挿絵では、怪盗が書斎で予告状を書いています。
+「Q-22 探偵試験、鏡面の暗号」の解答編の挿絵には、エリカと探偵が描かれています。ただし、スマホ画面では人物は小さくなります。
+「Q-38 探偵、机上の宣告」の挿絵では、探偵が、立派な書斎でパソコンのモニターを見ています。スマホ画面では人物は小さくなりますが、書斎が映えます。
+「Q-44 探偵試験、三者の告発」は、エリカが探偵事務所のソファに座り、用紙を見つめています。 -->
 
 ## 収録問題例
 
