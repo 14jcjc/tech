@@ -1833,6 +1833,15 @@ a.btn-amazon,
   color: #fdba74;
 }
 
+// 「期間限定の半額セール中」のフォントカラー
+.sale-highlight {
+  color: #b3262d;
+}
+
+html[data-scheme="dark"] .sale-highlight {
+  color: #ff9b9b;
+}
+
 // .btn-amazon {
 //   display: flex; /* inline-flex から変更して幅調整しやすく */
 //   align-items: center;

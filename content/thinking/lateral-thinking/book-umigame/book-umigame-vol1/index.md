@@ -22,6 +22,11 @@ tags:
 image: cover-book-umigame-vol1.png
 ---
 
+本書は Amazon で<strong class="sale-highlight">期間限定の半額セール中</strong>です。  
+気になっていた方は、この機会をお見逃しなく❗️
+
+{{< amazon-btn product="umigame_vol1_kindle" location="book_info" purpose="product_page" label="Amazonの商品ページへ" >}}
+
 ## ひとりでも、じっくり真相に迫れる！
 
 **『謎解き水平思考クイズ VOL.1: 多段階ヒント付き ウミガメのスープ』** を、AmazonのKindleストアで出版しました。
