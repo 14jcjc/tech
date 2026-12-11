@@ -10,10 +10,17 @@
   "free_sample"
 -}}
 
+{{- $allowedVariants := slice
+  "button"
+  "text"
+-}}
+
 {{- $productKey := .Get "product" | default "" -}}
 {{- $location := .Get "location" | default "" -}}
 {{- $purpose := .Get "purpose" | default "" -}}
-{{- $label := .Get "label" | default "Kindleストアで見る" -}}
+{{- $variant := .Get "variant" | default "button" -}}
+{{- $isText := eq $variant "text" -}}
+{{- $label := .Get "label" | default (cond $isText "Amazonの商品ページ" "Kindleストアで見る") -}}
 
 {{- $errors := slice -}}
 {{- $bookID := "" -}}
@@ -96,6 +103,16 @@
   -}}
 {{- end -}}
 
+{{- if not (in $allowedVariants $variant) -}}
+  {{- $errors = $errors | append
+    (printf
+      "variant が不正です (%q)。許可値: %s"
+      $variant
+      (delimit $allowedVariants ", ")
+    )
+  -}}
+{{- end -}}
+
 {{- if $errors -}}
   {{- errorf
     "amazon-btn: %s [%s]"
@@ -103,8 +120,10 @@
     .Position
   -}}
 {{- else -}}
-<div class="btn-amazon-wrap">
-  <a class="btn-amazon"
+  {{- if not $isText -}}
+    <div class="btn-amazon-wrap">
+  {{- end -}}
+  <a class="{{ if $isText }}amazon-text-link{{ else }}btn-amazon{{ end }}"
     href="https://www.amazon.co.jp/dp/{{ $asin }}"
     target="_blank"
     rel="noopener"
@@ -115,5 +134,7 @@
     onclick="if(typeof window.gtag==='function'){var d=this.dataset;window.gtag('event','click_amazon_link',{book_id:d.bookId,asin:d.asin,link_location:d.linkLocation,link_purpose:d.linkPurpose});}">
     {{- $label -}}
   </a>
-</div>
+  {{- if not $isText -}}
+    </div>
+  {{- end -}}
 {{- end -}}

@@ -22,10 +22,8 @@ tags:
 image: cover-book-umigame-vol1.png
 ---
 
-本書は Amazon で<strong class="sale-highlight">期間限定の半額セール中</strong>です。  
-気になっていた方は、この機会をお見逃しなく❗️
-
-{{< amazon-btn product="umigame_vol1_kindle" location="book_info" purpose="product_page" label="Amazonの商品ページへ" >}}
+ただいま、本書は<strong class="sale-highlight">期間限定の半額セール中</strong>です。  
+セール価格は {{< amazon-btn product="umigame_vol1_kindle" location="book_info" purpose="product_page" variant="text" >}} でご確認いただけます。
 
 ## ひとりでも、じっくり真相に迫れる！
 
@@ -94,9 +92,7 @@ image: cover-book-umigame-vol1.png
 
 ---
 
-ここで紹介した問題のヒントと解答は、Amazonの無料サンプルでお読みいただけます。
-
-{{< amazon-btn product="umigame_vol1_kindle" location="sample_guide_start" purpose="free_sample" label="無料サンプルを読む" >}}
+この2問のヒントと解答は、{{< amazon-btn product="umigame_vol1_kindle" location="sample_guide_start" purpose="free_sample" variant="text" >}} から入手できる無料サンプルで読めます。
 
 {{% comment %}}
 {{< amazon-btn product="umigame_vol1_kindle" location="book_info" purpose="product_page" >}}
@@ -164,7 +160,7 @@ Amazon の商品ページでは、**無料サンプル**も公開されていま
 
 ### 2. 無料サンプルを送信する
 
-Amazonの商品ページで「**無料サンプルを送信**」をタップします。
+{{< amazon-btn product="umigame_vol1_kindle" location="sample_guide_end" purpose="free_sample" variant="text" >}} で「**無料サンプルを送信**」をタップします。
 
 <div class="gallery-image gallery-base">
   <a href="sample-button.png" data-width="1085" data-height="348">
@@ -176,9 +172,7 @@ Amazonの商品ページで「**無料サンプルを送信**」をタップし�
 
 ### 3. Kindleアプリで読む
 
-Kindleアプリを開き、ライブラリに表示された本書の表紙をタップすると、無料サンプルを読めます。  
-
-{{< amazon-btn product="umigame_vol1_kindle" location="sample_guide_end" purpose="free_sample" label="無料サンプルを読む" >}}
+Kindleアプリを開き、ライブラリに表示された本書の表紙をタップすると、無料サンプルを読めます。
 
 {{% comment %}}
 

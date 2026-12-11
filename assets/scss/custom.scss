@@ -1824,6 +1824,19 @@ a.btn-amazon,
   }
 }
 
+// 「Amazonの商品ページ」のリンクの装飾 (太字・青色・下線)
+.article-content a.amazon-text-link {
+  color: #1d56a6;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+  box-shadow: none;
+}
+
+:root[data-scheme="dark"] .article-content a.amazon-text-link {
+  color: #93c5fd;
+}
+
 // 「ウミガメのスープ制作の十戒」のフォントカラー
 .article-content .umigame-card.umigame-card--guidelines > .umigame-card__title {
   color: #c2410c;
