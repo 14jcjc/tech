@@ -22,13 +22,10 @@ tags:
 image: cover-book-umigame-vol1.png
 ---
 
-本書は、12月24日まで<strong class="sale-highlight">期間限定の半額セール中</strong>です。  
+Kindle版は、12月24日まで<strong class="sale-highlight">期間限定の半額セール中</strong>です。  
 セール価格は {{< amazon-btn product="umigame_vol1_kindle" location="book_info" purpose="product_page" variant="text" >}} でご確認いただけます。
 
 ## ひとりでも、じっくり真相に迫れる！
-
-**『謎解き水平思考クイズ VOL.1: 多段階ヒント付き ウミガメのスープ』** を、AmazonのKindleストアで出版しました。
-<!-- Kindleストアで予約開始しました -->
 
 通話アプリで**200名以上**に実際に出題したオリジナル問題の中から、「面白い！」と好評だったものを厳選して収録しています。
 
@@ -92,7 +89,7 @@ image: cover-book-umigame-vol1.png
 
 ---
 
-この2問のヒントと解答は、{{< amazon-btn product="umigame_vol1_kindle" location="sample_guide_start" purpose="free_sample" variant="text" >}} から入手できる無料サンプルで読めます。
+この2問のヒントと解答は、{{< amazon-btn product="umigame_vol1_kindle" location="sample_guide_start" purpose="free_sample" variant="text" >}} から入手できるKindleの無料サンプルで読めます。
 
 {{% comment %}}
 {{< amazon-btn product="umigame_vol1_kindle" location="book_info" purpose="product_page" >}}
@@ -107,12 +104,19 @@ image: cover-book-umigame-vol1.png
 
 ## 書籍情報
 
-* 書名：**『謎解き水平思考クイズ VOL.1: 多段階ヒント付き ウミガメのスープ』**  
-* 形式：Kindle電子書籍
-* 発売日：2026年4月30日
+**『謎解き水平思考クイズ VOL.1: 多段階ヒント付き ウミガメのスープ』**
 
-Amazon の商品ページでは、**無料サンプル**も公開されています。  
-まずは冒頭の4問を解いて、問題やヒントの雰囲気をお確かめください。
+| 形式 | 発売日 |
+| --- | --- |
+| Kindle版 ( 電子書籍 ) | 2026年4月30日 |
+| ペーパーバック版 ( 紙の本 ) | 2026年12月19日 |
+
+ペーパーバック版は334ページで、判型は約13.3 × 20.3 cmです。
+
+* {{< amazon-btn product="umigame_vol1_kindle" location="book_info" purpose="product_page" variant="text" label="Kindle版のAmazonの商品ページはこちら" >}}
+* {{< amazon-btn product="umigame_vol1_paperback" location="book_info" purpose="product_page" variant="text" label="ペーパーバック版のAmazonの商品ページはこちら" >}}
+
+Kindle版の**無料サンプル**で、冒頭の4問をお試しいただけます。
 
 <!-- * 現在：予約注文受付中 -->
 <!-- ## 商品ページはこちら -->
@@ -132,7 +136,7 @@ Amazon の商品ページでは、**無料サンプル**も公開されていま
 
 {{% /comment %}}
 
-## 無料サンプルの読み方
+## Kindle版の無料サンプルの読み方
 
 無料のKindleアプリを使って、スマートフォンやタブレットで本書の一部を試し読みできます。  
 以下の3ステップで読めます。
