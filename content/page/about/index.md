@@ -44,7 +44,7 @@ links:
 - {{% ref2 path="/thinking/lateral-thinking/book-umigame/book-umigame-vol1" %}}
 
 2025年よりJAPAN MENSA会員。  
-同会の月刊会報誌のクイズコーナーに、自作のクイズがこれまでに3回掲載されています。
+同会の月刊会報誌のクイズコーナーに、自作のクイズがこれまでに4回掲載されています。
 
 - {{% ref2 path="/thinking/mensa/mensa-quiz-01" %}}
 
