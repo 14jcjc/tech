@@ -24,8 +24,10 @@ tags:
 image: cover-book-umigame-vol1.png
 ---
 
+{{% comment %}}
 Kindle版は、12月24日まで<strong class="sale-highlight">期間限定の半額セール中</strong>です。  
 セール価格は {{< amazon-btn product="umigame_vol1_kindle" location="book_info" purpose="product_page" variant="text" >}} でご確認いただけます。
+{{% /comment %}}
 
 ## ひとりでも、じっくり真相に迫れる！
 
