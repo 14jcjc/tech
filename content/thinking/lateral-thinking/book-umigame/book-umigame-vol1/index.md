@@ -151,6 +151,14 @@ Amazonの**無料サンプル**で、以下の問題をお試しいただけま�
 
 PCのブラウザで {{< amazon-btn product="umigame_vol1_paperback" location="sample_guide_end" purpose="free_sample" variant="text" >}} を開き、表紙画像の下にある「**サンプルを読む**」をクリックすると、冒頭11問を試し読みできます。
 
+<div class="gallery-image gallery-base">
+  <a href="sample-button-PB.png" data-width="2368" data-height="368">
+    <img src="sample-button-PB.png"
+      alt="Amazon商品ページの無料サンプルを送信ボタン"
+      style="display: block; margin: auto; width: 100%; max-width: 620px; height: auto;">
+  </a>
+</div>
+
 ## Kindle版の無料サンプルの読み方
 
 無料のKindleアプリを使って、スマートフォンやタブレットで本書の一部を試し読みできます。  
