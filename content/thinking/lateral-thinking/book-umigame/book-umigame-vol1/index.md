@@ -120,7 +120,14 @@ Kindle版は、12月24日まで<strong class="sale-highlight">期間限定の半
 * {{< amazon-btn product="umigame_vol1_kindle" location="book_info" purpose="product_page" variant="text" label="Kindle版のAmazonの商品ページはこちら" >}}
 * {{< amazon-btn product="umigame_vol1_paperback" location="book_info" purpose="product_page" variant="text" label="ペーパーバック版のAmazonの商品ページはこちら" >}}
 
-Kindle版の**無料サンプル**で、冒頭の4問をお試しいただけます。
+<!-- Kindle版の**無料サンプル**で、冒頭の4問をお試しいただけます。 -->
+
+Amazonの**無料サンプル**で、以下の問題をお試しいただけます。
+
+* Kindle版：冒頭4問
+* ペーパーバック版：冒頭11問
+
+※ ペーパーバック版の試し読みは、PCのブラウザからご利用いただけます。
 
 <!-- * 現在：予約注文受付中 -->
 <!-- ## 商品ページはこちら -->
@@ -139,6 +146,10 @@ Kindle版の**無料サンプル**で、冒頭の4問をお試しいただけま
 </div>
 
 {{% /comment %}}
+
+## ペーパーバック版の試し読み方法
+
+PCのブラウザで {{< amazon-btn product="umigame_vol1_paperback" location="sample_guide_end" purpose="free_sample" variant="text" >}} を開き、表紙画像の下にある「**サンプルを読む**」をクリックすると、冒頭11問を試し読みできます。
 
 ## Kindle版の無料サンプルの読み方
 
